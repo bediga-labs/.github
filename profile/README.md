@@ -19,7 +19,7 @@ nobody can track, villages that run out of water in May. Each one is built in th
 | **Scam Check** | Suspicious call or message? Check it in Telugu in 30 seconds. Lost money? First-hour steps (1930) and a ready police complaint | [Live](https://bediga-labs.github.io/scam-check/) |
 | **RTI Helper** | A citizen's letters in Telugu or English in 2 minutes: complaint → RTI application → first appeal; nothing leaves your phone | [Live](https://bediga-labs.github.io/rti-helper/) |
 | **Tap-Counter** | One tap per sale for tea stalls and tiffin centres; a cash check every night | [Live phone app](https://bsharan.github.io/tap-counter/) |
-| **Roju Balam** | A 1-minute daily diary for Indian food, stomach and sleep, in Telugu and English; the diary stays on your phone | [Live, first version](https://bediga-labs.github.io/roju-balam/) |
+| **RojuBalam** | A 1-minute daily diary for Indian food, stomach and sleep, in Telugu and English; the diary stays on your phone | [Live, first version](https://bediga-labs.github.io/roju-balam/) |
 | **Tally Counter, Resurrected** | Tap-Counter rebuilt with Kiro's spec-driven workflow (AWS Kiroween 2026) | [Live](https://bsharan.github.io/tally-counter-resurrected/) |
 | **Tap-Counter Cloud** | Serverless night summary: Lambda, API Gateway, DynamoDB, EventBridge (AWS Weekend Challenge) | [Demo video](https://youtu.be/HOogRyRdMDc) |
 | **Works Watch** | An AI agent that explains Karimnagar's public road and water works from official tender notices, with strict guardrails | Building (Nov–Dec 2026) |
